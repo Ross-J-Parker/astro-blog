@@ -1,36 +1,42 @@
 ---
 layout: ../layouts/AboutLayout.astro
-title: "About"
+title: About
 ---
+<p>
+  I'm Ross Parker, a Senior Digital Education Consultant at Durham University's Centre for Academic
+  Development (DCAD). I've spent over 12 years in digital education, helping staff and students use
+  technology in ways that make teaching, learning and assessment more effective and more inclusive.
+</p>
 
-AstroPaper is a minimal, responsive and SEO-friendly Astro blog theme. I designed and crafted this based on [my personal blog](https://satnaing.dev/blog).
+<h2>What I do</h2>
 
-This theme is aimed to be accessible out of the box. Light and dark mode are supported by
-default and additional color schemes can also be configured.
+<p>
+  In a nutshell, I help people get the most from digital technology in teaching and learning. This
+  includes workflow design, digital assessment, accessibility, audio and video, AI, and learning
+  analytics. A big part of my role is evaluating new tools, making the case for them, and building
+  the workflows and guidance that help people use them well.
+</p>
 
-This theme is self-documented \_ which means articles/posts in this theme can also be considered as documentations. So, see the documentation for more info.
+<h2>Highlights</h2>
 
-<div>
-  <img src="/assets/dev.svg" class="sm:w-1/2 mx-auto" alt="coding dev illustration">
-</div>
+<ul>
+  <li><strong>Open education:</strong> co-wrote Durham University's first Open Educational Resources (OER) policy in 2025.</li>
+  <li><strong>Accessibility:</strong> introduced and supported Chirun, which turns LaTeX source into accessible web pages, and developed a LaTeX-to-Word workflow using Pandoc and a custom macro.</li>
+  <li><strong>Video in education:</strong> played a key role in rolling out the university's lecture capture service, Encore, and presented at the Panopto North American User Conference in Seattle in 2019.</li>
+  <li><strong>Research collaborations:</strong> worked with academics and students on projects using Augmented Reality to simulate lab experiments, 3D models of geological outcrops for more accessible field trips, and VisualPDE, which brings interactive maths and science to the web.</li>
+</ul>
 
-## Tech Stack
+<h2>Background</h2>
 
-This theme is written in vanilla JavaScript (+ TypeScript for type checking) and a little bit of ReactJS for some interactions. TailwindCSS is used for styling; and Markdown is used for blog contents.
+<p>
+  I hold an MSc in Digital Education from the University of Edinburgh and am working towards
+  Senior Fellowship of Advance HE (SFHEA). I'm currently studying for a postgraduate qualification
+  in Senior Leadership at Durham Business School.
+</p>
 
-## Features
+<h2>About this blog</h2>
 
-Here are certain features of this site.
-
-- fully responsive and accessible
-- SEO-friendly
-- light & dark mode
-- fuzzy search
-- super fast performance
-- draft posts
-- pagination
-- sitemap & rss feed
-- highly customizable
-
-If you like this theme, you can star/contribute to the [repo](https://github.com/satnaing/astro-paper).  
-Or you can even give any feedback via my [email](mailto:contact@satnaing.dev).
+<p>
+  This is where I occasionally write about digital education, accessibility, ed-tech and the
+  projects I'm working on. If any of it resonates, I'd be glad to hear from you.
+</p>
